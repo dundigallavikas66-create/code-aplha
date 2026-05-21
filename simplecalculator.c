@@ -2,37 +2,52 @@
 int main()
 {
     long int  a,b;
-    int choice=1;
-    printf("enter two numbers\n");
-    scanf("%ld %ld",&a,&b);
-    printf("enter 1 for addition\n");
-    printf("enter 2 for subtraction\n");
-    printf("enter 3 for multiplication\n");
-    printf("enter 4 for division\n");
-    printf("enter choice\n");
-    scanf("%d",&choice);
-    switch (choice)
-    {
-    case 1:
-        
-        printf("%ld\n",a+b);
-        break;
-        case 2:
-        
-        printf("%ld\n",a-b);
-        break;
-        case 3:
+    int c=1;
 
-        printf("%ld\n",a*b);
-        break;
-        case 4:
+    char choice;
+    while(c==1){
+
+        printf("enter two numbers\n");
+        scanf("%ld %ld",&a,&b);
+       
+        printf("enter the operation\n");
+        scanf(" %c",&choice);
+        switch (choice)
+        {
+        case '+':
+            
+            printf("%ld\n",a+b);
+            break;
+            case '-':
+            
+            printf("%ld\n",a-b);
+            break;
+            case '*':
+    
+            printf("%ld\n",a*b);
+            break;
+            case '/':
+                if(b==0)
+                    printf("Invalid\n");
+            else
+                {
+            printf("%lf\n",a/b);
+                }
+
+
+
+
+
+            
+            break;
         
-        printf("%lf\n",a/b);
-        break;
-    
-    default:printf("good bye\n");
-    
+        default:printf("good bye\n");
+        
     }
-    printf("---------END-----------\n");
+    printf("Press 1 to continue or 0 to exit:\n");
+    scanf("%d",&c);
+
+}
+printf("---------END-----------\n");
 return 0;
 }
